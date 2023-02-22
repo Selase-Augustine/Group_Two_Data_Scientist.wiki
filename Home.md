@@ -1,9 +1,9 @@
-# GROUP 2
-Gaffar Alhassan
-Augustine Selase Adotri
-Jonathan Asmah
-Daniel Aba Frederick
-Olakojo Olalekan Opeyemi
+**# GROUP (2) TWO MEMBERS**
+* Gaffar Alhassan
+* Augustine Selase Adotri
+* Jonathan Asmah
+* Daniel Aba Frederick
+* Olakojo Olalekan Opeyemi
 
 
 ![Bike Trip](https://user-images.githubusercontent.com/56511970/220489728-8c4e7470-1f88-4616-837c-068ddb4c6fc9.png)
@@ -22,9 +22,10 @@ The Total number of Bikers was calculated by counting distinctively the number o
 The Total trip duration was also calculated by summing all the trips taken by the bikers.
 A trend analysis was also conducted to know and understand the overall trip by the bikers. This was done by creating a pie chart of the total trip duration by bikeid. The chart helped to know the bikers who had taken the most trips.
 
-TOP 10 BIKERS BY TRIP DURATION
+**TOP 10 BIKERS BY TRIP DURATION**
 An analysis was carried out to identify the top 10 bikers by total trip duration. The total trip duration was calculated by summing the trip duration for each biker. The top 10 bikers were then ranked in descending order in a clockwise manner.
-CONDITIONAL FORMATTING
+
+**CONDITIONAL FORMATTING**
 Conditional formatting was applied to the charts to highlight the difference in their rankings. 10 colours were picked to represent each bike's id. This helped to quickly identify the bikeid of each biker.
 CONCLUSION
 The analysis provided a comprehensive view of the trip durations of the 5794 bikers over time and also helped to identify the top 10 bikers with the highest trip durations.
